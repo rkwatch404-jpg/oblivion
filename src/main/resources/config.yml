@@ -1,0 +1,134 @@
+# oblivion_bn 1.0.0 | Paper 1.21.11 | Java 21
+# UTF-8. После изменения: /oblivion reload.
+# Время указывается в тиках, если не обозначено иначе. 20 тиков = 1 секунда.
+# MiniMessage и legacy & поддерживаются отдельно, не смешивайте их.
+
+modules:
+  hardcore: true
+  immortal: true
+  identity: true
+  tabspoof: false
+  events: true
+  cinema: true
+
+deathban:
+  # Перманентный бан по UUID хранится в data.yml и проверяется до входа.
+  enabled: true
+  # Минимум 1 тик: сначала стандартное сообщение о смерти, затем kick/quit.
+  kick-delay-ticks: 1
+  suppress-death-screen: true
+  force-quit-message: true
+  # OP по умолчанию имеет oblivion.bypass. Для теста снимите это право.
+  exceptions: []
+  totem-saves: true
+  drop-items: true
+  drop-head: false
+  force-hard: true
+  # Пакет JOIN_GAME; применяется при следующем подключении. Не меняет level.dat.
+  visual-hardcore: true
+  sound:
+    enabled: true
+    name: "entity.wither.death"
+    volume: 1
+    pitch: 1
+    category: MASTER
+    # ALL, WORLD, RADIUS. Для ALL звук воспроизводится у каждого слушателя.
+    audience: ALL
+    radius: 128
+  effects:
+    lightning: false
+    title: false
+    particles: false
+    firework: false
+    particle: SOUL
+    particle-count: 30
+    title-fade-in: 10
+    title-stay: 50
+    title-fade-out: 15
+
+immortal:
+  # INVULNERABLE, CANCEL_DEATH, BAN_ONLY. /kill обрабатывается отменой PlayerDeathEvent.
+  mode: INVULNERABLE
+  revive-health: 1
+  persist: true
+
+identity:
+  default-style: null
+  allow-display-overflow: false
+  max-display-length: 64
+  chat-renderer: true
+  custom: ["NullWalker","AshenFox","VoidEcho","HollowKnight"]
+  realistic: ["NightFox","ItsRaven","BlockHunter","SilverOak","Dream"]
+  prefixes: [Night, Silver, Lost, Shadow, Lunar, Void, Silent, Frost, Its]
+  suffixes: [Fox, Raven, Craft, Walker, Wolf, Oak, Stone, Byte]
+
+skins:
+  auto-apply: false
+  restore-on-disable: true
+  pool: ["Notch","jeb_","Dinnerbone"]
+  cache-hours: 24
+  cache-max-entries: 500
+  # Общая пауза между HTTP-запросами; запросы выполняются одним фоновым потоком.
+  request-delay-ms: 1200
+  request-timeout-seconds: 10
+  # Пресет: name или uuid, либо value + signature (подписанная textures).
+  presets:
+    classic:
+      name: Notch
+
+tabspoof:
+  count: 40
+  style: null
+  batch-size: 50
+  # Глобальный лимит отправок, не лимит на каждого зрителя.
+  packets-per-tick: 2
+  ping-min: 20
+  ping-max: 150
+  game-mode: SURVIVAL
+  list-order-start: 1000
+  spoof-server-list-count: false
+  header-enabled: true
+  # Ванильный клиент рисует максимум 80 строк. Реальные слоты не создаются.
+
+events:
+  fake-kick-sequence: true
+  sound: true
+  title: false
+  max-random-deaths: 100
+  interval-ticks: 5
+  causes:
+    zombie: "{player} был убит зомби"
+    fall: "{player} разбился насмерть"
+    lava: "{player} решил поплавать в лаве"
+    fire: "{player} сгорел заживо"
+    player: "{player} был убит игроком {killer}"
+    void: "{player} выпал из мира"
+    drown: "{player} утонул"
+
+freeze:
+  movement: true
+  rotation: false
+  blocks: true
+  interactions: true
+  damage: true
+
+cinema:
+  camera-fly-speed: 0.1
+  fake-vanish-messages: false
+  hide-advancements: true
+  hide-join: false
+  hide-quit: false
+  hide-death: false
+
+discord:
+  enabled: false
+  # URL хранится только в конфигурации. Не публикуйте webhook-токен.
+  webhook-url: ""
+  username: oblivion_bn
+
+storage:
+  # Снимок YAML создаётся на главном потоке, атомарная запись выполняется фоном.
+  autosave-seconds: 30
+logging:
+  deaths: true
+  admin-actions: true

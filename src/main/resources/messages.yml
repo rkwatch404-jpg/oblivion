@@ -1,0 +1,43 @@
+# Сообщения UTF-8. MiniMessage или legacy & в одной строке, не оба сразу.
+# Для явного выбора начните строку с mm: или legacy:.
+# Плейсхолдеры вставляются как текст, а не как исполняемые MiniMessage-теги.
+prefix: '<dark_gray>[<green>oblivion</green>]</dark_gray> '
+no-permission: '<red>Недостаточно прав: {permission}'
+player-only: '<red>Эта команда доступна только игроку.'
+usage: '<gray>Использование: <white>{usage}'
+not-found: '<red>Игрок или сохранённые данные не найдены: {player}'
+disabled: '<yellow>Этот модуль выключен в config.yml.'
+done: '<green>Готово: {action}'
+error: '<red>Не удалось выполнить действие: {error}'
+reloaded: '<green>Конфигурация перезагружена.'
+status: '<gray>Death-ban: <green>{enabled}</green> · Живых: <white>{alive}</white> · Забанено: <white>{banned}'
+stats: '<gray>{player}: смертей <white>{deaths}</white>, доступных жизней <white>{lives}'
+list: '<gray>{label}: <white>{players}'
+immortal-check: '<gray>Бессмертие {player}: <white>{state}'
+skin-loading: '<gray>Загружаем скин {skin} в фоновом потоке...'
+skin-applied: '<green>Скин обновлён: {player}.'
+# Доступно: player, killer, cause, death_message, date, world, x, y, z.
+kick: |-
+  <dark_red><bold>ПОСЛЕДНЯЯ ЖИЗНЬ</bold></dark_red>
+  <gray>{player}, твоя история завершена.
+  <white>{death_message}</white>
+  <dark_gray>{date} · {world} · {x} {y} {z}
+  <red>Перманентный бан за смерть.</red>
+rejoin: |-
+  <red><bold>У тебя больше нет жизней.</bold></red>
+  <gray>{death_message}
+  <dark_gray>Дата смерти: {date}
+  <gray>Обратись к администрации для возрождения.
+death-title: '<red>{player} умер'
+death-subtitle: '<gray>История подошла к концу.'
+# quit используется принудительно для death-ban, в том числе при скрытых обычных выходах.
+quit: '<yellow>{player} покинул игру'
+join: '<yellow>{player} присоединился к игре'
+fake-chat: '<white>{player}</white><gray>: {message}'
+broadcast-as: '<gold>[{player}]</gold> <white>{message}'
+fake-ban: '<white>Забанен игрок {player}'
+fake-op: '<gray>{player} получил права оператора'
+fake-advancement: '<white>{player}</white><gray> получил достижение <green>[{message}]'
+tab-header: '<green><bold>OBLIVION SMP</bold></green><newline><gray>В списке: {count}'
+tab-footer: '<dark_gray>Одна жизнь. Одна история.'
+discord-death: '{player} умер: {death_message} | {world} {x} {y} {z} | {date}'
