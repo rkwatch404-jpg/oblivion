@@ -1,0 +1,234 @@
+name: oblivion_bn
+version: 1.0.0
+main: dev.oblivion.bn.OblivionPlugin
+api-version: "1.21.11"
+authors: [Oblivion]
+description: Hardcore and cinematic tools for Paper 1.21.11
+depend: [packetevents]
+softdepend: [PlaceholderAPI]
+load: POSTWORLD
+commands:
+  oblivion:
+    description: "oblivion_bn oblivion"
+    usage: "/oblivion"
+  immortal:
+    description: "oblivion_bn immortal"
+    usage: "/immortal"
+  nick:
+    description: "oblivion_bn nick"
+    usage: "/nick"
+  skin:
+    description: "oblivion_bn skin"
+    usage: "/skin"
+  tabspoof:
+    description: "oblivion_bn tabspoof"
+    usage: "/tabspoof"
+  fakedeath:
+    description: "oblivion_bn fakedeath"
+    usage: "/fakedeath"
+  fakejoin:
+    description: "oblivion_bn fakejoin"
+    usage: "/fakejoin"
+  fakeleave:
+    description: "oblivion_bn fakeleave"
+    usage: "/fakeleave"
+  fakechat:
+    description: "oblivion_bn fakechat"
+    usage: "/fakechat"
+  broadcastas:
+    description: "oblivion_bn broadcastas"
+    usage: "/broadcastas"
+  fakeadvancement:
+    description: "oblivion_bn fakeadvancement"
+    usage: "/fakeadvancement"
+  fakeban:
+    description: "oblivion_bn fakeban"
+    usage: "/fakeban"
+  fakeop:
+    description: "oblivion_bn fakeop"
+    usage: "/fakeop"
+  freeze:
+    description: "oblivion_bn freeze"
+    usage: "/freeze"
+  unfreeze:
+    description: "oblivion_bn unfreeze"
+    usage: "/unfreeze"
+  freezeall:
+    description: "oblivion_bn freezeall"
+    usage: "/freezeall"
+  unfreezeall:
+    description: "oblivion_bn unfreezeall"
+    usage: "/unfreezeall"
+  vanish:
+    description: "oblivion_bn vanish"
+    usage: "/vanish"
+  camera:
+    description: "oblivion_bn camera"
+    usage: "/camera"
+    aliases: [cinematic]
+  title:
+    description: "oblivion_bn title"
+    usage: "/title"
+  god:
+    description: "oblivion_bn god"
+    usage: "/god"
+  fly:
+    description: "oblivion_bn fly"
+    usage: "/fly"
+  speed:
+    description: "oblivion_bn speed"
+    usage: "/speed"
+  lightning:
+    description: "oblivion_bn lightning"
+    usage: "/lightning"
+  scene:
+    description: "oblivion_bn scene"
+    usage: "/scene"
+  timeset:
+    description: "oblivion_bn timeset"
+    usage: "/timeset"
+  weather:
+    description: "oblivion_bn weather"
+    usage: "/weather"
+permissions:
+  oblivion.*:
+    default: op
+    children:
+      oblivion.command.reload: true
+      oblivion.command.unban: true
+      oblivion.command.banlist: true
+      oblivion.command.toggle: true
+      oblivion.command.status: true
+      oblivion.command.stats: true
+      oblivion.immortal.set: true
+      oblivion.immortal.remove: true
+      oblivion.immortal.list: true
+      oblivion.immortal.check: true
+      oblivion.nick.random: true
+      oblivion.nick.set: true
+      oblivion.nick.reset: true
+      oblivion.skin.random: true
+      oblivion.skin.set: true
+      oblivion.skin.reset: true
+      oblivion.tabspoof.set: true
+      oblivion.tabspoof.off: true
+      oblivion.tabspoof.refresh: true
+      oblivion.fakedeath: true
+      oblivion.fakedeath.random: true
+      oblivion.fakejoin: true
+      oblivion.fakeleave: true
+      oblivion.fakechat: true
+      oblivion.broadcastas: true
+      oblivion.fakeadvancement: true
+      oblivion.fakeban: true
+      oblivion.fakeop: true
+      oblivion.freeze: true
+      oblivion.unfreeze: true
+      oblivion.freezeall: true
+      oblivion.unfreezeall: true
+      oblivion.vanish: true
+      oblivion.camera: true
+      oblivion.title: true
+      oblivion.god: true
+      oblivion.fly: true
+      oblivion.speed: true
+      oblivion.lightning: true
+      oblivion.scene.save: true
+      oblivion.scene.load: true
+      oblivion.scene.list: true
+      oblivion.timeset: true
+      oblivion.weather: true
+      oblivion.bypass: true
+      oblivion.vanish.see: true
+  oblivion.command.reload:
+    default: op
+  oblivion.command.unban:
+    default: op
+  oblivion.command.banlist:
+    default: op
+  oblivion.command.toggle:
+    default: op
+  oblivion.command.status:
+    default: op
+  oblivion.command.stats:
+    default: op
+  oblivion.immortal.set:
+    default: op
+  oblivion.immortal.remove:
+    default: op
+  oblivion.immortal.list:
+    default: op
+  oblivion.immortal.check:
+    default: op
+  oblivion.nick.random:
+    default: op
+  oblivion.nick.set:
+    default: op
+  oblivion.nick.reset:
+    default: op
+  oblivion.skin.random:
+    default: op
+  oblivion.skin.set:
+    default: op
+  oblivion.skin.reset:
+    default: op
+  oblivion.tabspoof.set:
+    default: op
+  oblivion.tabspoof.off:
+    default: op
+  oblivion.tabspoof.refresh:
+    default: op
+  oblivion.fakedeath:
+    default: op
+  oblivion.fakedeath.random:
+    default: op
+  oblivion.fakejoin:
+    default: op
+  oblivion.fakeleave:
+    default: op
+  oblivion.fakechat:
+    default: op
+  oblivion.broadcastas:
+    default: op
+  oblivion.fakeadvancement:
+    default: op
+  oblivion.fakeban:
+    default: op
+  oblivion.fakeop:
+    default: op
+  oblivion.freeze:
+    default: op
+  oblivion.unfreeze:
+    default: op
+  oblivion.freezeall:
+    default: op
+  oblivion.unfreezeall:
+    default: op
+  oblivion.vanish:
+    default: op
+  oblivion.camera:
+    default: op
+  oblivion.title:
+    default: op
+  oblivion.god:
+    default: op
+  oblivion.fly:
+    default: op
+  oblivion.speed:
+    default: op
+  oblivion.lightning:
+    default: op
+  oblivion.scene.save:
+    default: op
+  oblivion.scene.load:
+    default: op
+  oblivion.scene.list:
+    default: op
+  oblivion.timeset:
+    default: op
+  oblivion.weather:
+    default: op
+  oblivion.bypass:
+    default: op
+  oblivion.vanish.see:
+    default: op
